@@ -37,10 +37,16 @@
     };
     # openssh.enable = true; Enable the OpenSSH daemon.
     # xserver.libinput.enable = true; Enable touchpad support (enabled default in most desktopManager).
-    displayManager.dms-greeter = {
+    displayManager.noctalia-greeter = {
       enable = true;
-      compositor.name = "hyprland";
-      configHome = "/home/serj";
+      settings = {
+        cursor.size = 24;
+        keyboard.layout = "us";
+      };
+      cursorTheme = {
+        package = pkgs.bibata-cursors;
+        name = "Bibata-Modern-Ice";
+      };
     };
     power-profiles-daemon.enable = true;
   };
@@ -137,12 +143,13 @@
     hyprland = {
       enable = true;
       withUWSM = true;
+      xwayland.enable = true;
     };
-    dms-shell = {
+    noctalia = {
       enable = true;
       systemd = {
         enable = true;
-        restartIfChanged = true;
+        target = "hyprland-session.target";
       };
     };
     # Some programs need SUID wrappers, can be configured further or are

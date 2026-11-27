@@ -39,6 +39,10 @@ local browser = "brave"
 --## AUTOSTART ###
 --################
 
+hl.on("hyprland.start", function()
+  hl.exec_cmd("noctalia")
+end)
+
 --####################
 --## LOOK AND FEEL ###
 --####################
@@ -353,5 +357,5 @@ hl.config({
 
 
 -- DMS Include Configs
-require("dms.colors")
-require("dms.outputs")
+-- require("dms.colors")
+-- require("dms.outputs")
