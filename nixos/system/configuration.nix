@@ -185,7 +185,6 @@
     jellyfin
     jellyfin-desktop
     anki
-    fuzzel
     brave
     dropbox
     zsh

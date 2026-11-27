@@ -32,7 +32,7 @@ hl.monitor({
 
 local terminal = "ghostty"
 local fileManager = "nautilus"
-local menu = "fuzzel"
+local menu = "noctalia msg panel-toggle launcher"
 local browser = "brave"
 
 --################
