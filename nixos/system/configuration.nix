@@ -42,6 +42,7 @@
       compositor.name = "hyprland";
       configHome = "/home/serj";
     };
+    power-profiles-daemon.enable = true;
   };
 
   # Hardware Settings
