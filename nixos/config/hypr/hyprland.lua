@@ -288,7 +288,7 @@ hl.config({
         gaps_out = 5,
         border_size = 3,
         col = {
-            active_border = { colors = { "rgba(33ccffee)", "rgba(00ff99ee)" }, angle = 45 },
+            active_border = { colors = { "rgba(8d5fcbee)" } },
             inactive_border = 0,
         },
         resize_on_border = false,
