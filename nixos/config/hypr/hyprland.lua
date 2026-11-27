@@ -30,7 +30,7 @@ hl.monitor({
 --## MY PROGRAMS ###
 --##################
 
-local terminal = "alacritty"
+local terminal = "ghostty"
 local fileManager = "nautilus"
 local menu = "fuzzel"
 local browser = "brave"
