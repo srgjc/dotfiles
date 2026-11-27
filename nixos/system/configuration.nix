@@ -181,7 +181,7 @@
     brightnessctl
     playerctl
     nautilus
-    alacritty
+    ghostty
   ];
 
   environment.variables = {
