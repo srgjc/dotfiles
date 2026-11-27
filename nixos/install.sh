@@ -18,6 +18,7 @@ NIX_FILES=(
 # Directories from dotfiles/config/ -> ~/.config/
 CONFIG_FOLDERS=(
   "fuzzel"
+  "hypr"
 )
 
 # Files from dotfiles/home/ -> ~/
