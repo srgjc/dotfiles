@@ -29,6 +29,7 @@ cask "notion"
 cask "mullvad-vpn"
 cask "transmission"
 cask "bitwarden"
+cask "vscodium"
 
 # Mac App Store apps
 mas "GarageBand", id: 682658836
