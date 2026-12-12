@@ -30,6 +30,8 @@ cask "mullvad-vpn"
 cask "transmission"
 cask "bitwarden"
 cask "vscodium"
+cask "chatgpt"
+cask "opencode-desktop"
 
 # Mac App Store apps
 mas "GarageBand", id: 682658836
