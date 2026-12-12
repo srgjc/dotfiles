@@ -2,6 +2,6 @@ font-family = Lilex
 font-size = 14
 font-thicken
 quit-after-last-window-closed = true
-background-opacity = 1
-background-blur = false
-theme = dark:IR Black,light:Atom One Light
+background-opacity = 0.8
+background-blur = 45
+theme = dark:0x96f,light:Atom One Light
