@@ -2,6 +2,12 @@
 
 set -Eeuo pipefail
 
+# Terminal theme colors
+YELLOW='\033[0;93m'
+GREEN='\033[0;92m'
+PURPLE='\033[0;95m'
+RESET='\033[0m'
+
 # Flatpak application IDs to install
 APPS=(
     com.valvesoftware.Steam
@@ -37,11 +43,11 @@ fi
 for app in "${APPS[@]}"; do
     if flatpak info --user "$app" &>/dev/null ||
        flatpak info --system "$app" &>/dev/null; then
-        echo "[SKIP] $app is already installed."
+        echo -e "${YELLOW}[SKIP]${RESET} $app"
     else
-        echo "[INSTALL] $app"
+        echo -e "${GREEN}[INSTALL]${RESET} $app"
         flatpak install --noninteractive -y flathub "$app"
     fi
 done
 
-echo "Flatpak installation complete."
+echo -e "${PURPLE}[DONE]${RESET}"
