@@ -7,6 +7,15 @@ APPS=(
     com.valvesoftware.Steam
     com.spotify.Client
     org.signal.Signal
+    org.videolan.VLC
+    org.qbittorrent.qBittorrent
+    com.vscodium.codium
+    ai.opencode.opencode
+    com.usebruno.Bruno
+    com.notion.app.desktop.notion
+    dev.vencord.Vesktop
+    org.kde.isoimagewriter
+    org.kde.kasts
 )
 
 FLATHUB_URL="https://flathub.org/repo/flathub.flatpakrepo"
