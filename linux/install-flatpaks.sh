@@ -10,7 +10,6 @@ RESET='\033[0m'
 
 # Flatpak application IDs to install
 APPS=(
-    com.valvesoftware.Steam
     com.spotify.Client
     org.signal.Signal
     org.videolan.VLC
