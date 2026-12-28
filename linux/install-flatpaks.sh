@@ -20,7 +20,7 @@ APPS=(
     com.notion.app.desktop.notion
     dev.vencord.Vesktop
     org.kde.isoimagewriter
-    org.kde.kasts
+    md.obsidian.Obsidian
 )
 
 FLATHUB_URL="https://flathub.org/repo/flathub.flatpakrepo"
